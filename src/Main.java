@@ -4,10 +4,10 @@ public class Main {
         PetriDish dish = new PetriDish("Dish A", 12);
 
         Microbe m1 = new Microbe("Arash", "E.coli", 95, 1.0);
-        Microbe m2 = new Microbe("Bob", "E.coli", 70, 1.5);
-        Microbe m3 = new Microbe("Alex", "Bacillus", 60, 2.0);
-        Microbe m4 = new Microbe("Tiny", "E.coli", 50, 0.5);
-        Microbe m5 = new Microbe("Big", "Bacillus", 20, 5.0);
+        Microbe m2 = new Microbe("orka", "E.coli", 70, 1.5);
+        Microbe m3 = new Microbe("alish", "Bacillus", 60, 2.0);
+        Microbe m4 = new Microbe("sus", "E.coli", 50, 0.5);
+        Microbe m5 = new Microbe("kutosh", "Bacillus", 20, 5.0);
 
         dish.add(m1);
         dish.add(m2);
