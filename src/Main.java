@@ -33,10 +33,14 @@ public class Main {
             int removed = dish.removeDead();
             System.out.println("Removed dead microbes: " + removed);
         }
+        microbe(energy=2&&size=1.0){
+            
+        }
 
         System.out.println("\nFinal results:");
         System.out.println(dish);
         System.out.println("Strongest: " + dish.strongest());
         System.out.println("Average energy: " + dish.averageEnergy());
+        System.out.println()
     }
 }
