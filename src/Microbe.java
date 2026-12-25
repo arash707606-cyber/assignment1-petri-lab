@@ -142,4 +142,10 @@ public class Microbe {
                 + " | size " + size
                 + " | " + status;
     }
+    public int setSize(){
+        if (alive=false)
+        return size
+
+        
+    }
 }
