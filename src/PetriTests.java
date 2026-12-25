@@ -17,7 +17,7 @@ public class PetriTests {
 
         // Normal cases
 
-        Microbe m1 = new Microbe("Bob", "E.coli", 50, 1.0);
+        Microbe m1 = new Microbe("orka", "E.coli", 50, 1.0);
 
         m1.eat(20);
         check("Eating", m1.getEnergy() == 70);
@@ -25,7 +25,7 @@ public class PetriTests {
         m1.live();
         check("Living", m1.getEnergy() == 67);
 
-        Microbe m2 = new Microbe("Alex", "E.coli", 90, 1.0);
+        Microbe m2 = new Microbe("Alish", "E.coli", 90, 1.0);
         Microbe daughter = m2.divide();
 
         check("Division", daughter != null && m2.getEnergy() == 45);
@@ -33,12 +33,12 @@ public class PetriTests {
 
         // Boundary cases
 
-        Microbe m3 = new Microbe("Tiny", "E.coli", 95, 0.5);
+        Microbe m3 = new Microbe("sus", "E.coli", 95, 0.5);
         m3.eat(20);
 
         check("Maximum energy", m3.getEnergy() == 100);
 
-        Microbe m4 = new Microbe("Big", "Bacillus", 3, 1.0);
+        Microbe m4 = new Microbe("kutosh", "Bacillus", 3, 1.0);
         m4.live();
 
         check("Death", !m4.isAlive() && m4.getEnergy() == 0);
